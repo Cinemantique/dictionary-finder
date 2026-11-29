@@ -220,4 +220,78 @@ function showDictionaryDetails(id, catalogMode) {
         row.appendChild(link);
         container.appendChild(row);
     }
+
+    // Словник из отдельного публичного репозитория.
+    if (dictionary.wordlist_url) {
+        const viewRow = document.createElement("div");
+        viewRow.className = "detail-row";
+
+        const viewLink = document.createElement("a");
+        viewLink.href = dictionary.wordlist_url;
+        viewLink.target = "_blank";
+        viewLink.rel = "noopener noreferrer";
+        viewLink.textContent = "Просмотреть словник";
+        viewRow.appendChild(viewLink);
+        container.appendChild(viewRow);
+
+        const downloadRow = document.createElement("div");
+        downloadRow.className = "detail-row";
+
+        const downloadLink = document.createElement("a");
+        downloadLink.href = dictionary.wordlist_url;
+        downloadLink.target = "_blank";
+        downloadLink.rel = "noopener noreferrer";
+        downloadLink.textContent = "Скачать словник (TXT)";
+        downloadRow.appendChild(downloadLink);
+
+        const status = document.createElement("div");
+        status.setAttribute("role", "status");
+        downloadRow.appendChild(status);
+        container.appendChild(downloadRow);
+
+        // Атрибут download не гарантирует скачивание с другого домена.
+        // Получаем исходные байты только после нажатия и сохраняем как Blob.
+        let downloading = false;
+        downloadLink.addEventListener("click", async event => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
+                return;
+            }
+            event.preventDefault();
+            if (downloading) return;
+            downloading = true;
+            downloadLink.textContent = "Загрузка словника…";
+            status.textContent = "";
+
+            try {
+                const response = await fetch(dictionary.wordlist_url, {
+                    credentials: "omit"
+                });
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
+                }
+                const blob = await response.blob();
+                const filename = decodeURIComponent(
+                    new URL(dictionary.wordlist_url).pathname.split("/").pop()
+                );
+                const objectUrl = URL.createObjectURL(blob);
+                const saveLink = document.createElement("a");
+                saveLink.href = objectUrl;
+                saveLink.download = filename;
+                document.body.appendChild(saveLink);
+                try {
+                    saveLink.click();
+                } finally {
+                    saveLink.remove();
+                    setTimeout(() => URL.revokeObjectURL(objectUrl), 30000);
+                }
+            } catch (error) {
+                console.error("Не удалось скачать словник:", error);
+                status.textContent = "Не удалось скачать словник. " +
+                    "Воспользуйтесь ссылкой «Просмотреть словник» и сохраните файл вручную.";
+            } finally {
+                downloading = false;
+                downloadLink.textContent = "Скачать словник (TXT)";
+            }
+        });
+    }
 }
