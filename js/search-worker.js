@@ -6,9 +6,7 @@ const pendingParts = new Map();
 let manifestRequest;
 let savedSearch;
 
-function reverse(value) {
-    return Array.from(value).reverse().join("");
-}
+function reverse(value) { return Array.from(value).reverse().join(""); }
 
 async function fetchJson(filename, compressed = false) {
     const response = await fetch(new URL(filename, indexUrl));
@@ -58,19 +56,30 @@ async function matchingHeadwords(manifest, word, distinguishYo) {
     return entries.filter(([headword]) => normalize(headword, true) === key);
 }
 
-async function lookup(manifest, word, distinguishYo) {
+function allowedNumbers(manifest, ids) {
+    if (ids == null) return null;
+    const selected = new Set(ids);
+    return new Set(manifest.dictionaryIds.flatMap((id, number) => selected.has(id) ? [number] : []));
+}
+
+function filterNumbers(numbers, allowed) {
+    return allowed === null ? numbers : numbers.filter(number => allowed.has(number));
+}
+
+async function lookup(manifest, word, distinguishYo, allowed) {
     const entries = await matchingHeadwords(manifest, word, distinguishYo);
-    const numbers = new Set(entries.flatMap(([, ...ids]) => ids));
+    // При ограничении показываем только словари исходного заголовка.
+    const matching = allowed === null ? entries : entries.filter(([headword]) => headword === word);
+    const numbers = new Set(matching.flatMap(([, ...ids]) => filterNumbers(ids, allowed)));
     return Array.from(numbers, number => manifest.dictionaryIds[number]);
 }
 
-async function exactMatches(manifest, query, distinguishYo) {
+async function exactMatches(manifest, query, distinguishYo, allowed) {
     const entries = await matchingHeadwords(manifest, query, distinguishYo);
-    return entries.map(([word, ...numbers]) => [
-        word,
-        numbers.length,
-        numbers.map(number => manifest.dictionaryIds[number]),
-    ]).sort(([left], [right]) => compare(left, right));
+    return entries.flatMap(([word, ...numbers]) => {
+        const ids = filterNumbers(numbers, allowed);
+        return ids.length ? [[word, ids.length, ids.map(number => manifest.dictionaryIds[number])]] : [];
+    }).sort(([left], [right]) => compare(left, right));
 }
 
 function countsFor(group) {
@@ -89,7 +98,6 @@ function countsFor(group) {
 
 function selectParts(manifest, query, regex) {
     if (regex) return { parts: manifest.suffix, fromPrefix: false };
-
     const prefix = normalize(query.split(/[*?]/u, 1)[0], false);
     const suffix = reverse(normalize(/[^*?]*$/u.exec(query)[0], false));
     const ending = partsWithPrefix(manifest.suffix, suffix);
@@ -101,17 +109,38 @@ function selectParts(manifest, query, regex) {
         : { parts: ending, fromPrefix: false };
 }
 
-async function search(manifest, { query, regex, distinguishYo }) {
-    if (!regex && !/[*?]/u.test(query)) {
-        return exactMatches(manifest, query, distinguishYo);
+// Существующий суффиксный индекс хранит только количества, не ID словарей.
+// Для ограниченного поиска используем части префиксного индекса с ID.
+async function restrictedMatches(manifest, query, regex, matchesWord, allowed) {
+    const prefix = regex ? "" : normalize(query.split(/[*?]/u, 1)[0], false);
+    const parts = prefix ? partsWithPrefix(manifest.prefix, prefix) : manifest.prefix;
+    const matches = [];
+    for (let start = 0; start < parts.length; start += 6) {
+        const slice = parts.slice(start, start + 6);
+        // Не держим весь распакованный префиксный индекс в памяти при широком запросе.
+        const batch = await Promise.all(slice.map(part => pendingParts.get(part.file) ?? fetchJson(part.file, true)));
+        for (const part of batch) {
+            for (const group of Object.values(part)) {
+                for (const [word, ...numbers] of group) {
+                    const ids = filterNumbers(numbers, allowed);
+                    if (ids.length && matchesWord(word)) matches.push([word, ids.length, ids.map(number => manifest.dictionaryIds[number])]);
+                }
+            }
+        }
     }
+    return matches.sort(([left], [right]) => compare(left, right));
+}
 
+async function search(manifest, { query, regex, distinguishYo, dictionaryIds }) {
+    const allowed = allowedNumbers(manifest, dictionaryIds);
+    if (allowed !== null && !allowed.size) return [];
+    if (!regex && !/[*?]/u.test(query)) return exactMatches(manifest, query, distinguishYo, allowed);
     const pattern = regex ? prepareRegex(query, distinguishYo) : null;
     const matchesWord = pattern ? word => pattern.test(word) : wildcardMatcher(query, distinguishYo);
+    if (allowed !== null) return restrictedMatches(manifest, query, regex, matchesWord, allowed);
     const { parts, fromPrefix } = selectParts(manifest, query, regex);
     const matches = [];
-
-    // Load small batches to limit simultaneous requests and parsing.
+    // Оригинальный быстрый алгоритм для всех словарей.
     for (let start = 0; start < parts.length; start += 6) {
         const batch = await Promise.all(parts.slice(start, start + 6).map(readPart));
         for (const part of batch) {
@@ -130,7 +159,6 @@ async function search(manifest, { query, regex, distinguishYo }) {
             }
         }
     }
-
     matches.sort(([left], [right]) => compare(left, right));
     return matches;
 }
@@ -140,10 +168,10 @@ self.onmessage = async ({ data: { id, action, payload, manifest } }) => {
         const index = await readManifest(manifest);
         let result;
         if (action === "lookup") {
-            result = await lookup(index, payload.word, payload.distinguishYo);
+            result = await lookup(index, payload.word, payload.distinguishYo, allowedNumbers(index, payload.dictionaryIds));
         } else {
-            const { query, regex, distinguishYo, page, pageSize } = payload;
-            const key = JSON.stringify([query, regex, distinguishYo]);
+            const { query, regex, distinguishYo, page, pageSize, dictionaryIds } = payload;
+            const key = JSON.stringify([query, regex, distinguishYo, dictionaryIds == null ? null : [...new Set(dictionaryIds)].sort()]);
             if (savedSearch?.key !== key) {
                 const request = search(index, payload).catch(error => {
                     if (savedSearch?.key === key) savedSearch = undefined;

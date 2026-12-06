@@ -7,6 +7,7 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/search-filter.css">
 <script src="data/search/summary.js" defer></script>
 <script src="js/missing.js" defer></script>
 <script src="js/dictionaries.js" defer></script>
@@ -14,6 +15,7 @@
 <script src="js/search.js" defer></script>
 <script src="js/catalog.js" defer></script>
 <script src="js/app.js" defer></script>
+<script src="js/search-filter.js" defer></script>
 </head>
 <body>
 
@@ -44,6 +46,23 @@
             <input id="yo" type="checkbox">
             Различать Ё и Е
         </label>
+    </div>
+
+    <div id="dictionary-scope" class="dictionary-scope">
+        <button id="scope-toggle" class="scope-toggle" type="button" aria-expanded="false" aria-controls="scope-panel">
+            <span id="scope-label">Все словари</span><span class="scope-chevron" aria-hidden="true">▾</span>
+        </button>
+        <div id="scope-panel" class="scope-panel hidden">
+            <div class="scope-top">
+                <label><input id="scope-all" type="checkbox"> Все словари</label>
+                <button id="scope-clear" type="button" class="scope-link">Снять все</button>
+            </div>
+            <div id="scope-tree" class="scope-tree" aria-label="Типы и словари"></div>
+            <div class="scope-bottom">
+                <span id="scope-count" aria-live="polite"></span>
+                <button id="scope-apply" type="button">Применить</button>
+            </div>
+        </div>
     </div>
 
     <div id="status" aria-live="polite"></div>
