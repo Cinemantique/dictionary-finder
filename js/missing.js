@@ -15,15 +15,28 @@ function loadMissingManifest() {
 
 function appendMissingComparison(container, dictionary) {
     if (dictionary.id === 'wiktionary') return;
-    const panel = document.createElement('section');
-    panel.className = 'group';
+    // Нативный раскрывающийся блок: по умолчанию закрыт.
+    const disclosure = document.createElement('details');
+    disclosure.className = 'group';
+    const summary = document.createElement('summary');
+    summary.style.cursor = 'pointer';
+    summary.style.color = 'var(--primary)';
+    summary.style.borderBottom = '3px solid var(--primary)';
+    summary.style.paddingBottom = '7px';
     const heading = document.createElement('h2');
     heading.textContent = 'Сравнение с Викисловарём';
+    heading.style.display = 'inline';
+    heading.style.border = 'none';
+    heading.style.padding = '0';
+    heading.style.margin = '0';
+    summary.append(heading);
+    const panel = document.createElement('div');
     const status = document.createElement('p');
     status.setAttribute('role', 'status');
     status.textContent = 'Загрузка статистики…';
-    panel.append(heading, status);
-    container.append(panel);
+    panel.append(status);
+    disclosure.append(summary, panel);
+    container.append(disclosure);
     const format = n => n.toLocaleString('ru-RU');
 
     function addRow(label, value) {
@@ -38,61 +51,68 @@ function appendMissingComparison(container, dictionary) {
         panel.insertBefore(row, status);
     }
 
-    loadMissingManifest().then(manifest => {
-        const stats = Object.hasOwn(manifest, dictionary.id) ? manifest[dictionary.id] : null;
-        if (!stats) {
-            status.textContent = 'Сравнение для этого словаря пока не сформировано.';
-            return;
-        }
-        addRow('Заголовков в исходном словнике', format(stats.total));
-        addRow('Есть в Викисловаре', format(stats.present));
-        addRow('Нет в Викисловаре', format(stats.missing));
-        const coverage = stats.total ? (100 * stats.present / stats.total).toLocaleString('ru-RU', { maximumFractionDigits: 2 }) + ' %' : '—';
-        addRow('Покрытие Викисловарём', coverage);
-        status.textContent = 'Регистр и Е/Ё различаются; ударения игнорируются. Сравнение с локальным словником, а не с текущим состоянием сайта Викисловаря.';
-        if (!stats.missing) return;
-        const url = 'data/missing/' + encodeURIComponent(stats.file);
-        const actions = document.createElement('div');
-        actions.className = 'detail-row';
-        const toggle = document.createElement('button');
-        toggle.className = 'back-button';
-        toggle.textContent = 'Показать отсутствующие слова';
-        toggle.setAttribute('aria-expanded', 'false');
-        const download = document.createElement('a');
-        download.href = url;
-        download.download = dictionary.id + '_missing_wiktionary.txt';
-        download.textContent = 'Скачать список (TXT)';
-        actions.append(toggle, document.createTextNode('  '), download);
-        panel.append(actions);
-        const viewer = document.createElement('div');
-        viewer.className = 'hidden';
-        panel.append(viewer);
-        let loaded = false;
-        let loading = false;
-        toggle.addEventListener('click', async () => {
-            const open = viewer.classList.toggle('hidden') === false;
-            toggle.setAttribute('aria-expanded', String(open));
-            toggle.textContent = open ? 'Скрыть отсутствующие слова' : 'Показать отсутствующие слова';
-            if (!open || loaded || loading) return;
-            loading = true;
-            viewer.textContent = 'Загрузка списка…';
-            try {
-                const response = await fetch(url);
-                if (!response.ok) throw new Error(`HTTP ${response.status}`);
-                const words = (await response.text()).split(/\r?\n/u).filter(Boolean);
-                if (words.length !== stats.missing) throw new Error('Количество заголовков не совпадает со статистикой.');
-                renderMissingWords(viewer, words);
-                loaded = true;
-            } catch (error) {
-                viewer.textContent = 'Не удалось загрузить список. Сверните и откройте его повторно.';
-                console.error(error);
-            } finally {
-                loading = false;
+    let requested = false;
+    disclosure.addEventListener('toggle', () => {
+        if (!disclosure.open || requested) return;
+        requested = true;
+        status.textContent = 'Загрузка статистики…';
+        loadMissingManifest().then(manifest => {
+            const stats = Object.hasOwn(manifest, dictionary.id) ? manifest[dictionary.id] : null;
+            if (!stats) {
+                status.textContent = 'Сравнение для этого словаря пока не сформировано.';
+                return;
             }
+            addRow('Заголовков в исходном словнике', format(stats.total));
+            addRow('Есть в Викисловаре', format(stats.present));
+            addRow('Нет в Викисловаре', format(stats.missing));
+            const coverage = stats.total ? (100 * stats.present / stats.total).toLocaleString('ru-RU', { maximumFractionDigits: 2 }) + ' %' : '—';
+            addRow('Покрытие Викисловарём', coverage);
+            status.textContent = 'Регистр и Е/Ё различаются; ударения игнорируются. Сравнение с локальным словником, а не с текущим состоянием сайта Викисловаря.';
+            if (!stats.missing) return;
+            const url = 'data/missing/' + encodeURIComponent(stats.file);
+            const actions = document.createElement('div');
+            actions.className = 'detail-row';
+            const toggle = document.createElement('button');
+            toggle.className = 'back-button';
+            toggle.textContent = 'Показать отсутствующие слова';
+            toggle.setAttribute('aria-expanded', 'false');
+            const download = document.createElement('a');
+            download.href = url;
+            download.download = dictionary.id + '_missing_wiktionary.txt';
+            download.textContent = 'Скачать список (TXT)';
+            actions.append(toggle, document.createTextNode('  '), download);
+            panel.append(actions);
+            const viewer = document.createElement('div');
+            viewer.className = 'hidden';
+            panel.append(viewer);
+            let loaded = false;
+            let loading = false;
+            toggle.addEventListener('click', async () => {
+                const open = viewer.classList.toggle('hidden') === false;
+                toggle.setAttribute('aria-expanded', String(open));
+                toggle.textContent = open ? 'Скрыть отсутствующие слова' : 'Показать отсутствующие слова';
+                if (!open || loaded || loading) return;
+                loading = true;
+                viewer.textContent = 'Загрузка списка…';
+                try {
+                    const response = await fetch(url);
+                    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                    const words = (await response.text()).split(/\r?\n/u).filter(Boolean);
+                    if (words.length !== stats.missing) throw new Error('Количество заголовков не совпадает со статистикой.');
+                    renderMissingWords(viewer, words);
+                    loaded = true;
+                } catch (error) {
+                    viewer.textContent = 'Не удалось загрузить список. Сверните и откройте его повторно.';
+                    console.error(error);
+                } finally {
+                    loading = false;
+                }
+            });
+        }).catch(error => {
+            status.textContent = 'Не удалось загрузить статистику сравнения. Сверните и откройте блок повторно.';
+            requested = false;
+            console.error(error);
         });
-    }).catch(error => {
-        status.textContent = 'Не удалось загрузить статистику сравнения.';
-        console.error(error);
     });
 }
 

@@ -221,8 +221,6 @@ function showDictionaryDetails(id, catalogMode) {
         container.appendChild(row);
     }
 
-    appendMissingComparison(container, dictionary);
-
     // Словник из отдельного публичного репозитория.
     if (dictionary.wordlist_url) {
         const viewRow = document.createElement("div");
@@ -296,4 +294,6 @@ function showDictionaryDetails(id, catalogMode) {
             }
         });
     }
+
+    appendMissingComparison(container, dictionary);
 }
