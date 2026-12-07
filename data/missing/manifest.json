@@ -87,7 +87,7 @@
     "total": 105991,
     "present": 34853,
     "missing": 71138,
-    "file": "list-fded87ae8ed3064d-b6eb1ce6bd186430.txt"
+    "file": "list-fded87ae8ed3064d-4d40a53b4ff2695c.txt"
   },
   "composites": {
     "total": 2696,
@@ -148,6 +148,12 @@
     "present": 21974,
     "missing": 2255,
     "file": "list-739bfe294791e97b-c78a46b227e3b3ec.txt"
+  },
+  "Kuznetsova": {
+    "total": 55047,
+    "present": 53094,
+    "missing": 1953,
+    "file": "list-f0da64ea2e34810a-e93bedca8ec3ac8b.txt"
   },
   "LargeOrth": {
     "total": 111902,
