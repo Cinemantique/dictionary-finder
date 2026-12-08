@@ -74,6 +74,21 @@
     "wordlist_url": "https://raw.githubusercontent.com/Cinemantique/dictionary-wordlists/main/academos/academos.txt",
     "word_count": 197982
   },
+  "affixoids": {
+    "id": "affixoids",
+    "name": "Аффиксоиды русского языка",
+    "short_name": "Аффиксоиды",
+    "author": "Н. А. Козулина, Е. А. Левашов, Е. Н. Шагалова",
+    "year": "2009",
+    "types": [
+      "morphemic&derivational"
+    ],
+    "url": null,
+    "description": null,
+    "search_url": null,
+    "wordlist_url": "https://raw.githubusercontent.com/Cinemantique/dictionary-wordlists/main/affixoids/affixoids.txt",
+    "word_count": 799
+  },
   "AS": {
     "id": "AS",
     "name": "Активный словарь русского языка",
@@ -118,6 +133,21 @@
     "search_url": "https://iling.spb.ru/dictionaries/344#issues",
     "wordlist_url": "https://raw.githubusercontent.com/Cinemantique/dictionary-wordlists/main/BAS3/BAS3.txt",
     "word_count": 127379
+  },
+  "Baskakov": {
+    "id": "Baskakov",
+    "name": "Русские фамилии тюркского происхождения",
+    "short_name": "Аффиксоиды",
+    "author": "Н. А. Баскаков",
+    "year": "1979",
+    "types": [
+      "onomastic"
+    ],
+    "url": null,
+    "description": "Книга известного советского тюрколога посвящена истории формирования русских фамилий тюркского происхождения. Содержит обширное историко-филологическое введение и анализ 300 русских фамилий, сопровождаемый сведениями из родословных и описаниями фамильных знаков (гербов).",
+    "search_url": null,
+    "wordlist_url": "https://raw.githubusercontent.com/Cinemantique/dictionary-wordlists/main/Baskakov/Baskakov.txt",
+    "word_count": 302
   },
   "bibliolex": {
     "id": "bibliolex",
@@ -223,6 +253,21 @@
     "search_url": "https://dic.academic.ru/contents.nsf/rus_orthography/",
     "wordlist_url": "https://raw.githubusercontent.com/Cinemantique/dictionary-wordlists/main/Bukchina98/Bukchina98.txt",
     "word_count": 105991
+  },
+  "BUS": {
+    "id": "BUS",
+    "name": "Большой универсальный словарь русского языка",
+    "short_name": "БУС",
+    "author": "В. В. Морковкин (редактор)",
+    "year": "2016",
+    "types": [
+      "universal"
+    ],
+    "url": "https://gramota.ru/biblioteka/slovari/bolshoj-universalnyj-slovar-russkogo-yazyka",
+    "description": "В словаре представлено около 30 000 наиболее употребительных слов всех частей речи, составляющих лексическое ядро русского языка. Впервые при каждом слове приводятся сведения, отражающие практически все его лингвистические свойства, а также культурологическая и страноведческая информация.",
+    "search_url": "https://gramota.ru/poisk?query=[word]&mode=slovari&dicts[]=48",
+    "wordlist_url": "https://raw.githubusercontent.com/Cinemantique/dictionary-wordlists/main/BUS/BUS.txt",
+    "word_count": 7388
   },
   "composites": {
     "id": "composites",

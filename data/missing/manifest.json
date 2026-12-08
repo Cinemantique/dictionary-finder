@@ -29,6 +29,12 @@
     "missing": 44048,
     "file": "list-86fa4a8bf15fcf88-c228852e08cec7c7.txt"
   },
+  "affixoids": {
+    "total": 799,
+    "present": 8,
+    "missing": 791,
+    "file": "list-1992082f572e07a8-9d65fdc23ba0f835.txt"
+  },
   "AS": {
     "total": 4379,
     "present": 4306,
@@ -46,6 +52,12 @@
     "present": 113358,
     "missing": 14021,
     "file": "list-f92e788fab4f8e8b-bc0b5f596dd51f30.txt"
+  },
+  "Baskakov": {
+    "total": 302,
+    "present": 241,
+    "missing": 61,
+    "file": "list-533b25905f139795-6b37f202429a41b2.txt"
   },
   "bibliolex": {
     "total": 7175,
@@ -88,6 +100,12 @@
     "present": 34853,
     "missing": 71138,
     "file": "list-fded87ae8ed3064d-4d40a53b4ff2695c.txt"
+  },
+  "BUS": {
+    "total": 7388,
+    "present": 7021,
+    "missing": 367,
+    "file": "list-39cd750a8f4374fa-b7c0dcf838667c51.txt"
   },
   "composites": {
     "total": 2696,

@@ -7,6 +7,10 @@
     "id": "spelling",
     "name": "Орфографические и грамматические словари"
   },
+  "morphemic&derivational": {
+    "id": "morphemic&derivational",
+    "name": "Морфемные и словообразовательные словари"
+  },
   "other_explanatory": {
     "id": "other_explanatory",
     "name": "Прочие толковые словари"
@@ -14,6 +18,10 @@
   "explanatory": {
     "id": "explanatory",
     "name": "Основные толковые словари"
+  },
+  "onomastic": {
+    "id": "onomastic",
+    "name": "Ономастические словари"
   },
   "etymological": {
     "id": "etymological",
@@ -27,16 +35,12 @@
     "id": "encyclopedias",
     "name": "Энциклопедические словари"
   },
-  "foreign_words": {
-    "id": "foreign_words",
-    "name": "Словари иностранных слов"
-  },
-  "morphemic&derivational": {
-    "id": "morphemic&derivational",
-    "name": "Морфемные и словообразовательные словари"
-  },
   "universal": {
     "id": "universal",
     "name": "Универсальные словари"
+  },
+  "foreign_words": {
+    "id": "foreign_words",
+    "name": "Словари иностранных слов"
   }
 }

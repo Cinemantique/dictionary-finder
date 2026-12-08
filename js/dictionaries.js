@@ -13,6 +13,7 @@ const TYPE_ORDER = [
     "phraseological",
     "historical",
 	"encyclopedias",
+	"onomastic",
     "dialectal",
     "synonyms",
     "antonyms",
