@@ -221,6 +221,12 @@
     "missing": 5825,
     "file": "list-5ea7ce9828a68671-8d20c2100c0e9746.txt"
   },
+  "Pospelov1998": {
+    "total": 7366,
+    "present": 3568,
+    "missing": 3798,
+    "file": "list-9f33237186c3ce4d-5997d7127e5bd98b.txt"
+  },
   "rare_words": {
     "total": 3451,
     "present": 516,
@@ -334,6 +340,12 @@
     "present": 49052,
     "missing": 3679,
     "file": "list-9c273b84186cd71d-04bd354f67fed0f5.txt"
+  },
+  "Географические_названия_Урала": {
+    "total": 1181,
+    "present": 441,
+    "missing": 740,
+    "file": "list-95434d94fce8d688-34d3be36c4623928.txt"
   },
   "STSRYA": {
     "total": 134267,

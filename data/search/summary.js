@@ -1,1 +1,1 @@
-const INDEX_SUMMARY = {"wordCount":1003361,"dictionaryCount":58,"manifest":"index-3c2000408c8c45432074.json"};
+const INDEX_SUMMARY = {"wordCount":1006380,"dictionaryCount":60,"manifest":"index-6d77b54b426138891899.json"};
