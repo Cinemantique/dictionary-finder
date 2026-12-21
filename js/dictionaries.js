@@ -6,6 +6,7 @@ const TYPE_ORDER = [
     "foreign_words",
     "terminological",
 	"other_explanatory",
+    "synonyms_antonyms",
     "spelling",
     "orthoepic",
 	"morphemic&derivational",
@@ -15,8 +16,6 @@ const TYPE_ORDER = [
 	"encyclopedias",
 	"onomastic",
     "dialectal",
-    "synonyms",
-    "antonyms",
     "frequency"
 ];
 

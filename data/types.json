@@ -11,6 +11,10 @@
     "id": "morphemic&derivational",
     "name": "Морфемные и словообразовательные словари"
   },
+  "synonyms_antonyms": {
+    "id": "synonyms_antonyms",
+    "name": "Словари синонимов и антонимов"
+  },
   "other_explanatory": {
     "id": "other_explanatory",
     "name": "Прочие толковые словари"

@@ -1,33 +1,33 @@
 {
   "11-17": {
     "total": 97066,
-    "present": 12529,
-    "missing": 84537,
-    "file": "list-f7a956df55b6dc3a-58419849a2135dd1.txt"
+    "present": 12525,
+    "missing": 84541,
+    "file": "list-f7a956df55b6dc3a-d81aae12132b4b59.txt"
   },
   "16-17": {
     "total": 16728,
-    "present": 6757,
-    "missing": 9971,
-    "file": "list-15e52135b564d5c7-fcb2af8c641841fe.txt"
+    "present": 6758,
+    "missing": 9970,
+    "file": "list-15e52135b564d5c7-c93f39c0ea66954e.txt"
   },
   "SlRYa18": {
     "total": 87258,
-    "present": 40637,
-    "missing": 46621,
-    "file": "list-463089295edc4874-47ab0ea15ded4117.txt"
+    "present": 40646,
+    "missing": 46612,
+    "file": "list-463089295edc4874-dedabf8ba87252fd.txt"
   },
   "XIX": {
     "total": 2558,
-    "present": 668,
-    "missing": 1890,
-    "file": "list-af4b27c0cefadc97-b64ebc453b8de770.txt"
+    "present": 669,
+    "missing": 1889,
+    "file": "list-af4b27c0cefadc97-88656f1c1e9f5bf0.txt"
   },
   "akademos": {
-    "total": 197981,
-    "present": 153933,
-    "missing": 44048,
-    "file": "list-86fa4a8bf15fcf88-c228852e08cec7c7.txt"
+    "total": 197980,
+    "present": 153949,
+    "missing": 44031,
+    "file": "list-86fa4a8bf15fcf88-3bd2c62f06ee23d8.txt"
   },
   "affixoids": {
     "total": 799,
@@ -35,23 +35,29 @@
     "missing": 791,
     "file": "list-1992082f572e07a8-9d65fdc23ba0f835.txt"
   },
+  "Aleksandrova": {
+    "total": 34946,
+    "present": 33246,
+    "missing": 1700,
+    "file": "list-d3a75353fd7156de-2749b880158fc4f4.txt"
+  },
   "AS": {
     "total": 4379,
-    "present": 4306,
-    "missing": 73,
-    "file": "list-de148153b07d4292-0ed7eaebdde80394.txt"
+    "present": 4304,
+    "missing": 75,
+    "file": "list-de148153b07d4292-d26528fee9aac29e.txt"
   },
   "AToS": {
     "total": 15613,
-    "present": 12843,
-    "missing": 2770,
-    "file": "list-a27032c19f5a71cb-c3b22a1f5a781e8b.txt"
+    "present": 12847,
+    "missing": 2766,
+    "file": "list-a27032c19f5a71cb-2c59ab1bf7290aed.txt"
   },
   "BAS3": {
     "total": 127379,
-    "present": 113358,
-    "missing": 14021,
-    "file": "list-f92e788fab4f8e8b-bc0b5f596dd51f30.txt"
+    "present": 113356,
+    "missing": 14023,
+    "file": "list-f92e788fab4f8e8b-5a1c23f5c225602b.txt"
   },
   "Baskakov": {
     "total": 302,
@@ -61,75 +67,75 @@
   },
   "bibliolex": {
     "total": 7175,
-    "present": 5557,
-    "missing": 1618,
-    "file": "list-8582b3a950ec6d27-405289129bd479a8.txt"
+    "present": 5558,
+    "missing": 1617,
+    "file": "list-8582b3a950ec6d27-13930f58e3770cf9.txt"
   },
   "BOS": {
     "total": 51374,
-    "present": 47882,
-    "missing": 3492,
-    "file": "list-546e1dc9e3ce428e-b2b4a7139a6187ea.txt"
+    "present": 47884,
+    "missing": 3490,
+    "file": "list-546e1dc9e3ce428e-23aefa0356c8c6cc.txt"
   },
   "BRE": {
     "total": 48446,
-    "present": 23758,
-    "missing": 24688,
-    "file": "list-82601d1f2649a374-5e1c27faf551ef62.txt"
+    "present": 23794,
+    "missing": 24652,
+    "file": "list-82601d1f2649a374-07fad76de3189d94.txt"
   },
   "BSE1": {
     "total": 35973,
-    "present": 17744,
-    "missing": 18229,
-    "file": "list-a4476d6b4057b129-de9c1ae88ef933db.txt"
+    "present": 17763,
+    "missing": 18210,
+    "file": "list-a4476d6b4057b129-80833cfbffa9f5e2.txt"
   },
   "BSE3": {
     "total": 40399,
-    "present": 23382,
-    "missing": 17017,
-    "file": "list-dcc6fad0c34c4b36-b958ff03fdbf6c13.txt"
+    "present": 23389,
+    "missing": 17010,
+    "file": "list-dcc6fad0c34c4b36-01cd8eac205bf1ef.txt"
   },
   "kuznetsov": {
     "total": 108984,
-    "present": 97991,
-    "missing": 10993,
-    "file": "list-cc9280ea6ffbb9ee-14761e847c168b12.txt"
+    "present": 97992,
+    "missing": 10992,
+    "file": "list-cc9280ea6ffbb9ee-9ee9a3f034090cc1.txt"
   },
   "Bukchina98": {
     "total": 105991,
-    "present": 34853,
-    "missing": 71138,
-    "file": "list-fded87ae8ed3064d-4d40a53b4ff2695c.txt"
+    "present": 34859,
+    "missing": 71132,
+    "file": "list-fded87ae8ed3064d-4af609d46e31523d.txt"
   },
   "BUS": {
     "total": 7388,
-    "present": 7021,
-    "missing": 367,
-    "file": "list-39cd750a8f4374fa-b7c0dcf838667c51.txt"
+    "present": 7020,
+    "missing": 368,
+    "file": "list-39cd750a8f4374fa-12a4568ee694ef51.txt"
   },
   "composites": {
     "total": 2696,
-    "present": 1375,
-    "missing": 1321,
-    "file": "list-f74414fb80bb9e24-c616725b064212ab.txt"
+    "present": 1376,
+    "missing": 1320,
+    "file": "list-f74414fb80bb9e24-d873c157cb5bce8c.txt"
   },
   "Dal_BDK": {
     "total": 221257,
-    "present": 77433,
-    "missing": 143824,
-    "file": "list-e8c2feb8a59c65ab-0820039e45793e23.txt"
+    "present": 77436,
+    "missing": 143821,
+    "file": "list-e8c2feb8a59c65ab-e91b5d67998e8ff4.txt"
   },
   "Derksen": {
     "total": 1938,
-    "present": 1552,
-    "missing": 386,
-    "file": "list-184e2d5110546d1e-a28c208d17220916.txt"
+    "present": 1551,
+    "missing": 387,
+    "file": "list-184e2d5110546d1e-6f70c21847a0bc5e.txt"
   },
   "efremova": {
     "total": 133274,
-    "present": 120193,
-    "missing": 13081,
-    "file": "list-13b36c806b270452-bd0fe009fc09d75a.txt"
+    "present": 120183,
+    "missing": 13091,
+    "file": "list-13b36c806b270452-380ddb3245bd9e18.txt"
   },
   "EiV": {
     "total": 457,
@@ -145,57 +151,63 @@
   },
   "euphemisms": {
     "total": 4785,
-    "present": 2721,
-    "missing": 2064,
-    "file": "list-d7e41b24145de0d0-7fda27bb0dbb1244.txt"
+    "present": 2722,
+    "missing": 2063,
+    "file": "list-d7e41b24145de0d0-bbf7c6fe78ed4ae5.txt"
+  },
+  "Golikova2024": {
+    "total": 2982,
+    "present": 638,
+    "missing": 2344,
+    "file": "list-d245b8de28d154bc-80fc946530d84934.txt"
   },
   "IES": {
     "total": 4579,
-    "present": 4521,
-    "missing": 58,
-    "file": "list-3f992a4357a31066-197996515496681f.txt"
+    "present": 4520,
+    "missing": 59,
+    "file": "list-3f992a4357a31066-786377af6f0effa1.txt"
   },
   "Khimik": {
     "total": 1366,
-    "present": 975,
-    "missing": 391,
-    "file": "list-8fa3520f7de8718f-bea13e343e4c8803.txt"
+    "present": 976,
+    "missing": 390,
+    "file": "list-8fa3520f7de8718f-31abee4a94686a58.txt"
   },
   "Krysin": {
     "total": 24229,
-    "present": 21974,
-    "missing": 2255,
-    "file": "list-739bfe294791e97b-c78a46b227e3b3ec.txt"
+    "present": 21973,
+    "missing": 2256,
+    "file": "list-739bfe294791e97b-dd493e84b581e3e9.txt"
   },
   "Kuznetsova": {
     "total": 55047,
-    "present": 53094,
-    "missing": 1953,
-    "file": "list-f0da64ea2e34810a-e93bedca8ec3ac8b.txt"
+    "present": 53093,
+    "missing": 1954,
+    "file": "list-f0da64ea2e34810a-2bb92282b2c85807.txt"
   },
   "LargeOrth": {
     "total": 111902,
-    "present": 103284,
-    "missing": 8618,
-    "file": "list-ae8e5185bc5dc5e4-46306eeb090740d5.txt"
+    "present": 103287,
+    "missing": 8615,
+    "file": "list-ae8e5185bc5dc5e4-94545f46fcde63d1.txt"
   },
   "MAS": {
-    "total": 91882,
-    "present": 81965,
-    "missing": 9917,
-    "file": "list-6ad4182884b6f065-696c6ce22c9dea9b.txt"
+    "total": 91873,
+    "present": 81980,
+    "missing": 9893,
+    "file": "list-6ad4182884b6f065-c92b9001ae18fd38.txt"
   },
   "MorphemOrth": {
     "total": 101361,
-    "present": 96007,
-    "missing": 5354,
-    "file": "list-7042996d8c593002-c3ee6215913f324f.txt"
+    "present": 96005,
+    "missing": 5356,
+    "file": "list-7042996d8c593002-17b90fc465b920eb.txt"
   },
   "NSZ60": {
     "total": 3303,
-    "present": 3079,
-    "missing": 224,
-    "file": "list-547ad93eac9f3ab8-a47e43338a39c22b.txt"
+    "present": 3080,
+    "missing": 223,
+    "file": "list-547ad93eac9f3ab8-ef551df57b019f1a.txt"
   },
   "NSZ70": {
     "total": 5245,
@@ -205,69 +217,81 @@
   },
   "NSZ80": {
     "total": 6985,
-    "present": 6384,
-    "missing": 601,
-    "file": "list-f970adaf243f3912-9210b7e8843b6896.txt"
+    "present": 6383,
+    "missing": 602,
+    "file": "list-f970adaf243f3912-6497a9504f41307a.txt"
   },
   "NSZ90": {
     "total": 13722,
-    "present": 7873,
-    "missing": 5849,
-    "file": "list-679b3aeaa4de5e48-d5631af5abd0b953.txt"
+    "present": 7874,
+    "missing": 5848,
+    "file": "list-679b3aeaa4de5e48-5facecc31788a22f.txt"
   },
-  "Ozhegov": {
-    "total": 64746,
-    "present": 58921,
-    "missing": 5825,
-    "file": "list-5ea7ce9828a68671-8d20c2100c0e9746.txt"
+  "OSH4": {
+    "total": 68873,
+    "present": 62077,
+    "missing": 6796,
+    "file": "list-72d1042f95bc390c-67f649814d02b90f.txt"
+  },
+  "Pospelov-Moscow": {
+    "total": 3384,
+    "present": 736,
+    "missing": 2648,
+    "file": "list-d7baf51aa93e8269-e463117115e26707.txt"
+  },
+  "Pospelov-Russia": {
+    "total": 3365,
+    "present": 2138,
+    "missing": 1227,
+    "file": "list-7816ebeeadbf66e3-c5f0dca161c80491.txt"
   },
   "Pospelov1998": {
     "total": 7366,
-    "present": 3568,
-    "missing": 3798,
-    "file": "list-9f33237186c3ce4d-5997d7127e5bd98b.txt"
+    "present": 3574,
+    "missing": 3792,
+    "file": "list-9f33237186c3ce4d-2120b1a89d8899d1.txt"
   },
   "rare_words": {
     "total": 3451,
-    "present": 516,
-    "missing": 2935,
-    "file": "list-af92eafbff5224fe-ecd14f0cd41b22a2.txt"
+    "present": 518,
+    "missing": 2933,
+    "file": "list-af92eafbff5224fe-247a9d5a14649179.txt"
   },
   "RDES": {
     "total": 14594,
-    "present": 1942,
-    "missing": 12652,
-    "file": "list-d40af32f75afb45c-dac90be768d28c8b.txt"
+    "present": 1940,
+    "missing": 12654,
+    "file": "list-d40af32f75afb45c-450c05b8df202cfc.txt"
   },
   "RES": {
     "total": 17473,
-    "present": 6024,
-    "missing": 11449,
-    "file": "list-25bb6d457cbf1961-23b2cf495a31e606.txt"
+    "present": 6023,
+    "missing": 11450,
+    "file": "list-25bb6d457cbf1961-8d0dde2bc609f1f2.txt"
   },
   "Shankiy": {
     "total": 8815,
     "present": 8660,
     "missing": 155,
-    "file": "list-f9b8a4867337335b-93ed8b0c0560e989.txt"
+    "file": "list-f9b8a4867337335b-3c9f4b9fcb1accde.txt"
   },
   "Shaposhnikov": {
     "total": 9337,
-    "present": 9117,
-    "missing": 220,
-    "file": "list-17473a890b95ca70-8afce998b8b70b0c.txt"
+    "present": 9115,
+    "missing": 222,
+    "file": "list-17473a890b95ca70-cf54ec3c61680121.txt"
   },
   "Shetelya": {
     "total": 4634,
-    "present": 3277,
-    "missing": 1357,
-    "file": "list-e1de195c76f3686b-ab014cf5103f46a8.txt"
+    "present": 3278,
+    "missing": 1356,
+    "file": "list-e1de195c76f3686b-43750d52f42afb8b.txt"
   },
   "Shtudiner": {
     "total": 18572,
-    "present": 15131,
-    "missing": 3441,
-    "file": "list-16517e60cda9e231-ca9203304c19e3db.txt"
+    "present": 15134,
+    "missing": 3438,
+    "file": "list-16517e60cda9e231-6ebd03f1c1e99b91.txt"
   },
   "SKS": {
     "total": 3411,
@@ -283,15 +307,15 @@
   },
   "SolidSeparateHyphen": {
     "total": 42157,
-    "present": 18785,
-    "missing": 23372,
-    "file": "list-75e13ef42ddf870d-92e3626d4042847d.txt"
+    "present": 18787,
+    "missing": 23370,
+    "file": "list-75e13ef42ddf870d-e3bd3e846fd3afcd.txt"
   },
   "term_element": {
     "total": 4858,
-    "present": 3565,
-    "missing": 1293,
-    "file": "list-fa9980d5fa01d11e-3c6358f137ae6a72.txt"
+    "present": 3566,
+    "missing": 1292,
+    "file": "list-fa9980d5fa01d11e-6dbafa6d2f5a3081.txt"
   },
   "TKS": {
     "total": 267,
@@ -301,45 +325,45 @@
   },
   "TSRN1": {
     "total": 2319,
-    "present": 575,
-    "missing": 1744,
-    "file": "list-5f75cbdae9484dc7-0a2691701e844ef4.txt"
+    "present": 582,
+    "missing": 1737,
+    "file": "list-5f75cbdae9484dc7-0484cd5551be342c.txt"
   },
   "TSRN2": {
     "total": 1193,
-    "present": 485,
-    "missing": 708,
-    "file": "list-2f79888094e2e82e-fc2e32e444283f6f.txt"
+    "present": 488,
+    "missing": 705,
+    "file": "list-2f79888094e2e82e-fc1a7945351cf94b.txt"
   },
   "TSRRR": {
     "total": 11588,
-    "present": 11148,
-    "missing": 440,
-    "file": "list-e6c80a0a4e0cf660-c7e8cc047b8a5b2a.txt"
+    "present": 11147,
+    "missing": 441,
+    "file": "list-e6c80a0a4e0cf660-250cf3aa714a6680.txt"
   },
   "Ushakov": {
     "total": 87448,
-    "present": 78656,
-    "missing": 8792,
-    "file": "list-3b896b6a8c00881c-ab88eeea296c6d71.txt"
+    "present": 78648,
+    "missing": 8800,
+    "file": "list-3b896b6a8c00881c-d653988b7302fbd4.txt"
   },
   "Vasmer": {
     "total": 18185,
-    "present": 10297,
-    "missing": 7888,
-    "file": "list-05726a72c3c0c42e-39521eb9476b5738.txt"
+    "present": 10296,
+    "missing": 7889,
+    "file": "list-05726a72c3c0c42e-a2c09e41374e2c14.txt"
   },
   "zaliznyak": {
     "total": 108205,
-    "present": 101413,
-    "missing": 6792,
-    "file": "list-a79af3d50bb2d245-3da8b954030bc582.txt"
+    "present": 101416,
+    "missing": 6789,
+    "file": "list-a79af3d50bb2d245-9434563e6b548614.txt"
   },
   "Zarva": {
     "total": 52731,
-    "present": 49052,
-    "missing": 3679,
-    "file": "list-9c273b84186cd71d-04bd354f67fed0f5.txt"
+    "present": 49050,
+    "missing": 3681,
+    "file": "list-9c273b84186cd71d-1d1243251c68c259.txt"
   },
   "Географические_названия_Урала": {
     "total": 1181,
@@ -347,10 +371,22 @@
     "missing": 740,
     "file": "list-95434d94fce8d688-34d3be36c4623928.txt"
   },
+  "НОССРЯ": {
+    "total": 8591,
+    "present": 7236,
+    "missing": 1355,
+    "file": "list-814757a3cee4c300-b18e5bf906c02304.txt"
+  },
   "STSRYA": {
     "total": 134267,
-    "present": 54403,
-    "missing": 79864,
-    "file": "list-de67b8d9bd11e964-97f09d420bc52f5e.txt"
+    "present": 54409,
+    "missing": 79858,
+    "file": "list-de67b8d9bd11e964-30e039701e18dc2f.txt"
+  },
+  "Червинский": {
+    "total": 396,
+    "present": 375,
+    "missing": 21,
+    "file": "list-b4a8ccaa6e91c324-45cd1dda3962ba49.txt"
   }
 }
