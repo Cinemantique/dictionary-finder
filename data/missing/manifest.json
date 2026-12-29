@@ -57,7 +57,7 @@
     "total": 127379,
     "present": 113356,
     "missing": 14023,
-    "file": "list-f92e788fab4f8e8b-5a1c23f5c225602b.txt"
+    "file": "list-f92e788fab4f8e8b-42fae4bb718436b9.txt"
   },
   "Baskakov": {
     "total": 302,
@@ -190,6 +190,12 @@
     "present": 103287,
     "missing": 8615,
     "file": "list-ae8e5185bc5dc5e4-94545f46fcde63d1.txt"
+  },
+  "Levashov_2000": {
+    "total": 21087,
+    "present": 7167,
+    "missing": 13920,
+    "file": "list-05b19367998b6782-8bd41b9ea0ed35e2.txt"
   },
   "MAS": {
     "total": 91873,
@@ -365,17 +371,41 @@
     "missing": 3681,
     "file": "list-9c273b84186cd71d-1d1243251c68c259.txt"
   },
+  "Географические_названия_Вологодской_области": {
+    "total": 553,
+    "present": 116,
+    "missing": 437,
+    "file": "list-deca367d0d626999-1c7d48035db144da.txt"
+  },
+  "Географические_названия_Дальнего_Востока_России": {
+    "total": 256,
+    "present": 160,
+    "missing": 96,
+    "file": "list-235d4697c24b168b-1b52cfc0cba08096.txt"
+  },
   "Географические_названия_Урала": {
     "total": 1181,
     "present": 441,
     "missing": 740,
     "file": "list-95434d94fce8d688-34d3be36c4623928.txt"
   },
+  "Имена_городов": {
+    "total": 1221,
+    "present": 579,
+    "missing": 642,
+    "file": "list-34bdc8b63fa13309-f0b058549f2611b7.txt"
+  },
   "НОССРЯ": {
     "total": 8591,
     "present": 7236,
     "missing": 1355,
     "file": "list-814757a3cee4c300-b18e5bf906c02304.txt"
+  },
+  "Реки_Байкала": {
+    "total": 682,
+    "present": 173,
+    "missing": 509,
+    "file": "list-f5f08f7eabc211ad-783c289e7704f841.txt"
   },
   "STSRYA": {
     "total": 134267,
