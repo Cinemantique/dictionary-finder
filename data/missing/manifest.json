@@ -55,9 +55,9 @@
   },
   "BAS3": {
     "total": 127379,
-    "present": 113356,
-    "missing": 14023,
-    "file": "list-f92e788fab4f8e8b-42fae4bb718436b9.txt"
+    "present": 113358,
+    "missing": 14021,
+    "file": "list-f92e788fab4f8e8b-9ff9507daca9c6fe.txt"
   },
   "Baskakov": {
     "total": 302,
@@ -394,6 +394,24 @@
     "present": 579,
     "missing": 642,
     "file": "list-34bdc8b63fa13309-f0b058549f2611b7.txt"
+  },
+  "Историко-топонимический_словарь_России": {
+    "total": 1199,
+    "present": 736,
+    "missing": 463,
+    "file": "list-4a8a4288009ccfef-e36daa34d53e9576.txt"
+  },
+  "Краткий_топонимический_словарь": {
+    "total": 3898,
+    "present": 2279,
+    "missing": 1619,
+    "file": "list-57119dc953566eae-e4fdf28490f07ae0.txt"
+  },
+  "Мировая топонимика. Прилагательные от географических названий": {
+    "total": 18211,
+    "present": 6583,
+    "missing": 11628,
+    "file": "list-79d90cbc186ab859-7a206b20e700e320.txt"
   },
   "НОССРЯ": {
     "total": 8591,
