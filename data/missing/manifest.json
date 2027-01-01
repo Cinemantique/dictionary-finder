@@ -57,7 +57,7 @@
     "total": 127379,
     "present": 113358,
     "missing": 14021,
-    "file": "list-f92e788fab4f8e8b-9ff9507daca9c6fe.txt"
+    "file": "list-f92e788fab4f8e8b-79c6f28355440590.txt"
   },
   "Baskakov": {
     "total": 302,
@@ -174,10 +174,16 @@
     "file": "list-8fa3520f7de8718f-31abee4a94686a58.txt"
   },
   "Krysin": {
-    "total": 24229,
-    "present": 21973,
-    "missing": 2256,
-    "file": "list-739bfe294791e97b-dd493e84b581e3e9.txt"
+    "total": 24226,
+    "present": 21988,
+    "missing": 2238,
+    "file": "list-739bfe294791e97b-36813c65e85a091f.txt"
+  },
+  "Krysin2006": {
+    "total": 24588,
+    "present": 22421,
+    "missing": 2167,
+    "file": "list-8938ec66a34e571f-6d7d85d77e94ce38.txt"
   },
   "Kuznetsova": {
     "total": 55047,
